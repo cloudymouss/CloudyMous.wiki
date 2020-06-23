@@ -5,7 +5,7 @@
 
  
 # AWS 기술
-[AWS 보안 모범 사례](https://gist.github.com/serithemage/b87d47cdc5e3af28f1bf418e7b8f8950)
+[AWS 보안 모범 사례](https://d0.awsstatic.com/International/ko_KR/whitepapers/AWS_Security_Best_Practices_11052013.pdf)
 
 
 # AWS 참고
