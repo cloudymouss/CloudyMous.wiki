@@ -1,5 +1,5 @@
 # AWS 정책
-* [ISMS-P](https://aws.amazon.com/ko/compliance/k-isms/)
+* [AWS ISMS-P](https://aws.amazon.com/ko/compliance/k-isms/)
 * [KISA ISMS-P](https://isms.kisa.or.kr/main/)
 
 
